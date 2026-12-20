@@ -1,0 +1,31 @@
+# Artefatos de compilacao
+out/
+*.o
+*.out
+wx_probe
+layout_probe-nopie
+layout_probe-pie
+hardening_probe-plain
+hardening_probe-hardened
+seccomp_guard
+
+# Dumps, logs e arquivos temporarios
+*.log
+*.tmp
+*.core
+core
+core.*
+maps_*.txt
+strace_*.txt
+
+# Pacotes e arquivos locais
+*.zip
+.env
+.env.*
+
+# Editor e SO
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store

@@ -1,0 +1,14 @@
+services:
+  lab:
+    build:
+      context: .
+      dockerfile: Containerfile
+    image: localhost/lab-02-memoria-elf-seccomp:latest
+    container_name: lab-02-memoria-elf-seccomp
+    stdin_open: true
+    tty: true
+    security_opt:
+      - label=type:container_runtime_t
+    volumes:
+      - .:/lab:Z
+    command: /bin/bash
